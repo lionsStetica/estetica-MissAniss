@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estetica MissAniss</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #ffe4f3 50%, #ffd4eb 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #d946a6;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(217, 70, 166, 0.1);
+        }
+
+        .subtitle {
+            color: #9333ea;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .logo-space {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 40px;
+            border: 3px solid #d946a6;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            transition: transform 0.3s ease;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(217, 70, 166, 0.2);
+        }
+
+        .logo-space:hover {
+            transform: scale(1.05);
+        }
+
+        .logo-space img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .services {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .service-item {
+            flex: 1;
+            min-width: 100px;
+        }
+
+        .service-name {
+            color: #9333ea;
+            font-size: 0.9em;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #d946a6, transparent);
+            margin: 40px 0;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #fdf4ff 0%, #fae8ff 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-title {
+            font-size: 1.5em;
+            color: #9333ea;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .instagram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #d946a6, #9333ea);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(217, 70, 166, 0.3);
+        }
+
+        .instagram-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(217, 70, 166, 0.4);
+        }
+
+        .instagram-icon {
+            font-size: 1.5em;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .container {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Estetica MissAniss</h1>
+        <p class="subtitle">Tu belleza, nuestra pasión</p>
+        
+        <div class="logo-space">
+            <img src="logoTemporalE.jpeg" alt="Logo Estetica MissAniss">
+        </div>
+
+        <div class="services">
+            <div class="service-item">
+                <div class="service-icon">💅</div>
+                <div class="service-name">Manicure</div>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">💇</div>
+                <div class="service-name">Cabello</div>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">✨</div>
+                <div class="service-name">Facial</div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="contact-section">
+            <h2 class="contact-title">Contáctanos</h2>
+            <a href="https://www.instagram.com/tortoi_yizha/" target="_blank" class="instagram-link">
+                <span class="instagram-icon">📸</span>
+                <span>@missAniss_estetica</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
